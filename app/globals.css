@@ -261,20 +261,6 @@
     color: var(--ink-soft);
   }
 
-  .byline {
-    font-family: var(--font-sans);
-    font-size: 0.9375rem;
-    font-weight: 600;
-    line-height: 1.4;
-  }
-
-  .byline span {
-    display: block;
-    font-size: var(--step-meta);
-    font-weight: 400;
-    color: var(--ink-mute);
-  }
-
   /* ---------- Masthead ---------- */
   .utility {
     display: flex;
@@ -373,10 +359,6 @@
 
   .feature-head > * + * {
     margin-block-start: var(--space-3);
-  }
-
-  .feature-head .byline {
-    margin-block-start: var(--space-4);
   }
 
   .feature-grid {
@@ -479,6 +461,11 @@
     font-size: var(--step-s);
     line-height: 1.5;
     color: var(--ink-soft);
+  }
+
+  .dept-note {
+    margin-block-start: var(--space-4);
+    text-align: center;
   }
 
   .contact {

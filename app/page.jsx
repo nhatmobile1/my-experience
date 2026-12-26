@@ -201,10 +201,6 @@ function AboutPanel() {
             {profile.headline}
           </h2>
           <p className="dek">{profile.dek}</p>
-          <p className="byline">
-            {profile.certification.name}
-            <span>Certified by {profile.certification.issuer}</span>
-          </p>
         </header>
 
         <div className="feature-grid">
@@ -247,6 +243,10 @@ function AboutPanel() {
             </div>
           ))}
         </dl>
+        <p className="meta dept-note">
+          Certification: {profile.certification.name},{" "}
+          {profile.certification.issuer}
+        </p>
       </section>
 
       <section className="dept" aria-labelledby="about-contact">

@@ -13,11 +13,11 @@ export const metadata = {
   metadataBase: new URL("https://www.nhattran.me"),
   title: "Nhat Tran - Marketing Operations Expert",
   description:
-    "Marketing Operations leader building the systems B2B marketing teams run on: marketing automation, integrations, tech stack governance, and AI agents in production.",
+    "Marketing Operations leader building the processes B2B marketing teams work by, connecting the systems behind them, and putting AI to work on the repeat tasks.",
   openGraph: {
     title: "Nhat Tran - Marketing Operations Expert",
     description:
-      "Building the systems B2B marketing teams run on: marketing automation, integrations, tech stack governance, and AI agents in production.",
+      "Building the processes B2B marketing teams work by, connecting the systems behind them, and putting AI to work on the repeat tasks.",
     url: "https://www.nhattran.me",
     siteName: "Nhat Tran Portfolio",
     type: "website",
