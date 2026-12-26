@@ -17,7 +17,7 @@ const _geistMono = Geist_Mono({
 export const metadata = {
     metadataBase: new URL("https://www.nhattran.me"),
     title: "Nhat Tran - Marketing Operations Expert",
-    description: "Marketing Operations expert building efficient go-to-market engines through strategic process optimization, data-driven insights, and modern marketing technology.",
+    description: "Marketing Operations leader building the systems B2B marketing teams run on: marketing automation, integrations, tech stack governance, and AI agents in production.",
     openGraph: {
         title: "Nhat Tran - Marketing Operations Expert",
         description: "Building efficient marketing systems that drive measurable results through automation, integration, and process optimization.",

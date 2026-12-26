@@ -76,7 +76,7 @@ export default function Portfolio() {
                         className:
                           "text-sm md:text-base text-muted-foreground mt-2 max-w-xl text-pretty",
                         children:
-                          "Building scalable marketing systems that drive pipeline performance through automation, integration, and operational excellence.",
+                          "Building the systems B2B marketing teams run on: marketing automation, integrations, tech stack governance, and AI agents in production.",
                       }),
                     ],
                   }),
@@ -168,7 +168,8 @@ export default function Portfolio() {
               children: [
                 /*#__PURE__*/ _jsx("p", {
                   className: "text-sm text-muted-foreground",
-                  children: "© 2026 Nhat Tran. Built with Next.js",
+                  suppressHydrationWarning: true,
+                  children: `© ${new Date().getFullYear()} Nhat Tran. Built with Next.js`,
                 }),
                 /*#__PURE__*/ _jsxs("div", {
                   className: "flex items-center gap-4",
@@ -219,19 +220,19 @@ function AboutSection() {
               /*#__PURE__*/ _jsx("p", {
                 className: "text-base leading-relaxed text-muted-foreground",
                 children:
-                  "I'm a marketing operations professional who builds scalable systems that drive measurable results. Over the past 9 years at companies like Benchling, Intercom, and Malwarebytes, I've specialized in marketing automation, MarTech stack governance, data enrichment, AI-driven workflows, and GTM systems architecture.",
+                  "I'm a marketing operations professional with 10+ years of experience building the systems and infrastructure that B2B marketing teams run on. At companies like Benchling, Intercom, and Malwarebytes, I've specialized in marketing automation, integration architecture, tech stack governance, and lead lifecycle and campaign operations.",
               }),
               /*#__PURE__*/ _jsx("p", {
                 className:
                   "text-base leading-relaxed text-muted-foreground mt-4",
                 children:
-                  "My approach centers on transforming complex MarTech ecosystems into scalable, high-performing operations. I've implemented lifecycle automation systems that improved pipeline conversion, consolidated vendor tools to achieve substantial cost savings, and built operational playbooks and governance frameworks that scale team capabilities. I'm a Marketo Certified Expert with deep experience across the full marketing and revenue operations spectrum.",
+                  "Lately my focus is applied AI. I co-lead AI adoption for Benchling's Marketing team and build Claude skills and agents that turn repeat operations work, like campaign and event setup, into guided, self-serve workflows. I was the technical lead for Marketing's AI Week, and 100% of the team now uses AI in their work.",
               }),
               /*#__PURE__*/ _jsx("p", {
                 className:
                   "text-base leading-relaxed text-muted-foreground mt-4",
                 children:
-                  "Whether it's designing campaign architecture, integrating GTM systems, optimizing lead lifecycle management, or building data quality governance, I focus on building infrastructure that reduces operational friction and drives pipeline performance. My work helps marketing teams move faster, spend smarter, and measure what matters.",
+                  "I also own the marketing tech stack end to end, from vendor evaluation and contract negotiation to consolidation that has retired roughly $300K in annual vendor contracts. I'm a Marketo Certified Expert, and I focus on infrastructure that reduces operational friction so marketing teams can move faster, spend smarter, and measure what matters.",
               }),
             ],
           }),
@@ -259,24 +260,24 @@ function AboutSection() {
                 desc: "Marketo, campaign architecture, lifecycle automation, and scoring models",
               },
               {
-                title: "MarTech & GTM Systems",
-                desc: "Building and governing integrated marketing technology ecosystems for reliable data flow",
+                title: "AI & Automation",
+                desc: "Claude agents and skills, MCP, agentic workflows, and AI enablement and adoption",
+              },
+              {
+                title: "Systems & Integrations",
+                desc: "Salesforce, Workato, LeanData, Clay, Cvent, and Airtable, integrated and governed for reliable data flow",
               },
               {
                 title: "Data & Analytics",
-                desc: "Pipeline reporting, attribution modeling, data quality monitoring, and funnel analysis",
+                desc: "Snowflake, Sigma, SQL, pipeline reporting, and data quality monitoring",
+              },
+              {
+                title: "Vendor Management",
+                desc: "Contract negotiation, tool consolidation, and stack rationalization",
               },
               {
                 title: "Process Optimization",
                 desc: "Scalable workflows, SOPs, operational playbooks, and governance frameworks",
-              },
-              {
-                title: "Vendor Management",
-                desc: "Contract negotiation, tool consolidation, and budget optimization",
-              },
-              {
-                title: "Demand Generation",
-                desc: "Pipeline creation, lead scoring, funnel optimization, and conversion strategy",
               },
             ].map((expertise, index) =>
               /*#__PURE__*/ _jsxs(
@@ -353,16 +354,17 @@ function AboutSection() {
 function ExperienceSection() {
   const experiences = [
     {
-      title: "Senior Manager, Marketing Systems and Operations",
+      title: "Senior Manager, Marketing Systems",
       company: "Benchling",
       period: "February 2022 — Present",
       highlights: [
-        "Own the MarTech stack end-to-end, leading vendor evaluation, contract negotiations, and system integrations to improve performance and reduce operational costs",
-        "Architect scalable campaign operations framework with standardized intake workflows, execution playbooks, and post-campaign analysis across Marketo, Salesforce, and Airtable",
-        "Design and maintain lead lifecycle, MQL/MSL qualification scoring, and multi-touch attribution systems that power reliable pipeline reporting and revenue analytics",
-        "Drive AI and automation adoption across marketing operations, including Clay-powered persona classification, AI-driven audience enrichment, and automated campaign workflows",
-        "Partner cross-functionally with Demand Generation, Sales Operations, and Analytics teams to refine lead flow architecture and improve pipeline velocity",
-        "Build operational playbooks, SOPs, and training programs to scale marketing operations capabilities across the organization",
+        "Own the marketing tech stack end to end, from automation to integrations, covering vendor evaluation, contract negotiation, and stack governance",
+        "Co-lead Marketing's adoption of AI workflows through listening interviews, a 14-project roadmap, enablement sessions, and a shared skills library, getting 100% of the team using AI",
+        "Built Claude skills and AI agents that take over manual campaign and event setup across six systems, as technical lead for Marketing's AI Week",
+        "Led tool consolidation and stack rationalization, retiring roughly $300K in annual vendor contracts",
+        "Run vendor selection and cross-functional rollouts, including a data activation platform for Marketing and Customer Success, an email deliverability tool, and deduplication on an 800K-record database",
+        "Co-designed lead scoring and SLA-tracked routing in LeanData, plus AI-driven persona classification using Clay",
+        "Built the Marketing Ops and Events project boards and run the operations intake: nearly 500 requests since 2025, about 90% delivered, with a 4-day median turnaround on routine builds",
       ],
       technologies: [
         "Marketo",
@@ -370,11 +372,12 @@ function ExperienceSection() {
         "Workato",
         "LeanData",
         "Clay",
+        "Cvent",
         "Sigma",
-        "Python",
+        "Snowflake",
         "SQL",
-        "AI/LLM Workflows",
-        "Data Governance",
+        "Python",
+        "Claude Skills & MCP",
       ],
     },
     {
@@ -405,7 +408,7 @@ function ExperienceSection() {
       highlights: [
         "Built campaign operations infrastructure from the ground up, implementing intake workflows, SLA management, and QA protocols for marketing request processing",
         "Implemented lead routing and scoring system using LeanData, optimizing lead-to-sales handoff times and improving sales team response rates",
-        "Designed and launched customer lifecycle nurture program that drove significant improvements in product adoption and seat utilization",
+        "Designed and launched the company's first customer lifecycle nurture program, growing product seat utilization from 50–60% to 95%",
         "Created operational playbooks and training programs to upskill the marketing team on automation best practices and platform capabilities",
       ],
       technologies: [
@@ -517,6 +520,21 @@ function ExperienceSection() {
 function ProjectsSection() {
   const projects = [
     {
+      title: "AI Campaign Builder",
+      company: "Benchling",
+      description:
+        "Built a Claude skill that turns one guided intake into the planning record in Airtable, event pages in Confluence, the project workback in Jira, and a Slack announcement, with confirm-before-write and self-check guardrails. Took it from prototype to production use in five weeks as technical lead for Marketing's AI Week. Five marketers have used it to build industry, field, and webinar events.",
+      tags: ["Claude Skills", "AI Agents", "Campaign Operations", "Jira"],
+    },
+    {
+      title: "Marketing AI Adoption Program",
+      company: "Benchling",
+      description:
+        "Co-led AI adoption for the Marketing team: ran listening interviews, turned them into a 14-project roadmap, led enablement sessions, and stood up a shared skills library.",
+      tags: ["AI Enablement", "Training", "Change Management"],
+      impact: "100% of the team using AI, per internal survey",
+    },
+    {
       title: "MarTech Stack Consolidation",
       company: "Benchling",
       description:
@@ -544,6 +562,27 @@ function ProjectsSection() {
       description:
         "Built persona classification system using Clay AI enrichment to identify prospect roles, departments, and interests from LinkedIn profile signals. Replaced manual SDR tagging with automated multi-dimensional classification across a biotech-specific taxonomy.",
       tags: ["Clay", "AI Enrichment", "Persona Targeting", "Lead Scoring"],
+    },
+    {
+      title: "Data Activation Platform Rollout",
+      company: "Benchling",
+      description:
+        "Ran the purchase and lead the rollout of a data activation platform for Marketing and Customer Success: legal and security review, SSO, Salesforce sync design, field mapping across 1,500+ Salesforce fields, and cross-team training.",
+      tags: ["Platform Rollout", "Salesforce", "Snowflake", "Vendor Management"],
+    },
+    {
+      title: "Marketing BI Migration to Sigma",
+      company: "Benchling",
+      description:
+        "Led the multi-quarter move of Marketing's reporting from Mode to Sigma on Snowflake, building new campaign, campaign member, lead and contact, and attribution datasets and rebuilding the Marketing and Demand dashboards.",
+      tags: ["Sigma", "Snowflake", "Data Modeling", "Dashboards"],
+    },
+    {
+      title: "Event Platform Implementation",
+      company: "Benchling",
+      description:
+        "Led Cvent for the flagship customer conference end to end: vendor selection, negotiation, implementation, and execution. Built registration flows, speaker and session management, the Marketo integration, and on-site check-in.",
+      tags: ["Cvent", "Event Operations", "Marketo Integration"],
     },
     {
       title: "Global Privacy Compliance Framework",

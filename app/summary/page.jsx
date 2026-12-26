@@ -115,7 +115,7 @@ export default function SummaryPage() {
                   className:
                     "text-base leading-relaxed text-muted-foreground print:text-gray-800",
                   children:
-                    "Marketing operations professional with 9 years of experience building scalable systems that drive pipeline performance. Specialized in marketing automation, MarTech stack governance, data enrichment, AI-driven workflows, and cross-functional GTM partnership at technology companies including Benchling, Intercom, and Malwarebytes. Marketo Certified Expert with proven track record of building global privacy compliance systems (GDPR/CASL), consolidating vendor tools for substantial cost savings, and designing lifecycle automation programs that drove revenue growth and product adoption.",
+                    "Marketing Operations leader with 10+ years of experience building the systems and infrastructure that B2B marketing teams run on. Leads AI adoption in Marketing and ships AI agents to production, alongside enterprise marketing automation, integration architecture, and tech stack governance at technology companies including Benchling, Intercom, and Malwarebytes. Marketo Certified Expert with a track record of consolidating stacks to cut spend, leading cross-functional platform rollouts, and designing lead lifecycle, campaign operations, and data quality systems at scale.",
                 }),
               ],
             }),
@@ -131,14 +131,14 @@ export default function SummaryPage() {
                   children: [
                     "Marketing Automation (Marketo)",
                     "CRM Integration (Salesforce)",
-                    "Lead Lifecycle Management",
-                    "AI-Driven Workflows",
-                    "Data Governance & Enrichment",
-                    "Privacy Compliance (GDPR/CASL)",
-                    "Vendor & Budget Optimization",
-                    "Cross-Functional GTM Leadership",
+                    "AI Agents & Claude Skills",
+                    "AI Enablement & Adoption",
+                    "Lead Lifecycle & Scoring",
+                    "Integration Architecture",
                     "MarTech Stack Governance",
-                    "Attribution Modeling & Analytics",
+                    "Vendor & Budget Optimization",
+                    "Data Quality & Pipeline Reporting",
+                    "Privacy Compliance (GDPR/CASL)",
                     "Campaign Architecture",
                     "Operational Playbooks & SOPs",
                   ].map((skill) =>
@@ -175,8 +175,7 @@ export default function SummaryPage() {
                             /*#__PURE__*/ _jsx("h3", {
                               className:
                                 "text-lg font-semibold print:text-black",
-                              children:
-                                "Senior Manager, Marketing Systems and Operations",
+                              children: "Senior Manager, Marketing Systems",
                             }),
                             /*#__PURE__*/ _jsx("p", {
                               className:
@@ -198,7 +197,7 @@ export default function SummaryPage() {
                                 }),
                                 /*#__PURE__*/ _jsx("span", {
                                   children:
-                                    "Own MarTech stack end-to-end, leading vendor evaluation, contract negotiations, and system integrations",
+                                    "Own the marketing tech stack end to end, from automation to integrations, including vendor evaluation and contract negotiation",
                                 }),
                               ],
                             }),
@@ -211,7 +210,7 @@ export default function SummaryPage() {
                                 }),
                                 /*#__PURE__*/ _jsx("span", {
                                   children:
-                                    "Architect scalable campaign operations framework with standardized intake workflows, execution playbooks, and post-campaign analysis",
+                                    "Co-lead Marketing's adoption of AI workflows, getting 100% of the team using AI",
                                 }),
                               ],
                             }),
@@ -224,7 +223,7 @@ export default function SummaryPage() {
                                 }),
                                 /*#__PURE__*/ _jsx("span", {
                                   children:
-                                    "Establish data governance and enrichment practices that ensure cross-system data quality for attribution, pipeline reporting, and revenue analytics",
+                                    "Built Claude skills and AI agents that take over manual campaign and event setup across six systems",
                                 }),
                               ],
                             }),
@@ -237,7 +236,20 @@ export default function SummaryPage() {
                                 }),
                                 /*#__PURE__*/ _jsx("span", {
                                   children:
-                                    "Drive AI and automation adoption across marketing operations, implementing AI-driven workflows for campaign planning and performance analysis",
+                                    "Led tool consolidation and stack rationalization, retiring roughly $300K in annual vendor contracts",
+                                }),
+                              ],
+                            }),
+                            /*#__PURE__*/ _jsxs("li", {
+                              className: "flex",
+                              children: [
+                                /*#__PURE__*/ _jsx("span", {
+                                  className: "mr-2",
+                                  children: "•",
+                                }),
+                                /*#__PURE__*/ _jsx("span", {
+                                  children:
+                                    "Co-designed lead scoring and SLA-tracked routing, plus AI-driven persona classification",
                                 }),
                               ],
                             }),
@@ -370,7 +382,7 @@ export default function SummaryPage() {
                                 }),
                                 /*#__PURE__*/ _jsx("span", {
                                   children:
-                                    "Designed and launched customer lifecycle nurture program that delivered notable gains in product adoption and retention",
+                                    "Launched the company's first customer lifecycle nurture program, growing product seat utilization from 50–60% to 95%",
                                 }),
                               ],
                             }),
@@ -465,13 +477,29 @@ export default function SummaryPage() {
                       children: [
                         /*#__PURE__*/ _jsx("h3", {
                           className: "font-semibold mb-1 print:text-black",
+                          children: "AI Adoption & Agents in Production",
+                        }),
+                        /*#__PURE__*/ _jsx("p", {
+                          className:
+                            "text-sm text-muted-foreground print:text-gray-800",
+                          children:
+                            "Co-led AI adoption for Benchling Marketing, with 100% of the team now using AI, and built Claude skills that turn one guided intake into the planning record, event pages, and project workback for a campaign",
+                        }),
+                      ],
+                    }),
+                    /*#__PURE__*/ _jsxs(Card, {
+                      className:
+                        "p-4 print:border print:border-gray-300 print:shadow-none",
+                      children: [
+                        /*#__PURE__*/ _jsx("h3", {
+                          className: "font-semibold mb-1 print:text-black",
                           children: "MarTech Stack Consolidation",
                         }),
                         /*#__PURE__*/ _jsx("p", {
                           className:
                             "text-sm text-muted-foreground print:text-gray-800",
                           children:
-                            "Led strategic vendor consolidation at Benchling, achieving significant cost savings while improving system performance and team efficiency",
+                            "Led tool consolidation and stack rationalization at Benchling, retiring roughly $300K in annual vendor contracts",
                         }),
                       ],
                     }),
@@ -487,7 +515,7 @@ export default function SummaryPage() {
                           className:
                             "text-sm text-muted-foreground print:text-gray-800",
                           children:
-                            "Designed customer lifecycle nurture program at Malwarebytes that delivered substantial gains in product adoption and retention through strategic engagement and personalized content delivery",
+                            "Launched the first customer lifecycle nurture program at Malwarebytes, growing product seat utilization from 50–60% to 95%",
                         }),
                       ],
                     }),
@@ -550,7 +578,7 @@ export default function SummaryPage() {
                           className:
                             "text-sm text-muted-foreground print:text-gray-800",
                           children:
-                            "Marketo (Certified Expert), Salesforce, LeanData, Demandbase, Airtable",
+                            "Marketo (Certified Expert), Salesforce, LeanData, Cvent, Demandbase, Airtable",
                         }),
                       ],
                     }),
@@ -567,7 +595,7 @@ export default function SummaryPage() {
                           className:
                             "text-sm text-muted-foreground print:text-gray-800",
                           children:
-                            "Sigma, Tableau, attribution modeling, pipeline reporting, data quality monitoring",
+                            "Snowflake, Sigma, SQL, Tableau, pipeline reporting, data quality monitoring",
                         }),
                       ],
                     }),
@@ -578,13 +606,13 @@ export default function SummaryPage() {
                         /*#__PURE__*/ _jsx("h3", {
                           className:
                             "font-semibold mb-2 text-sm print:text-black",
-                          children: "Automation & Integration",
+                          children: "AI, Automation & Integration",
                         }),
                         /*#__PURE__*/ _jsx("p", {
                           className:
                             "text-sm text-muted-foreground print:text-gray-800",
                           children:
-                            "Workato, Zapier, Clay, Python, SQL, API integrations, AI/LLM workflow automation",
+                            "Claude skills and agents, MCP, Clay, Workato, Zapier, REST APIs, Python",
                         }),
                       ],
                     }),
@@ -601,9 +629,31 @@ export default function SummaryPage() {
                           className:
                             "text-sm text-muted-foreground print:text-gray-800",
                           children:
-                            "Asana, Wrike, lead scoring, lifecycle automation, campaign architecture",
+                            "Jira, Asana, Wrike, lead scoring, lifecycle automation, campaign architecture",
                         }),
                       ],
+                    }),
+                  ],
+                }),
+              ],
+            }),
+            /*#__PURE__*/ _jsxs("section", {
+              className: "mb-8",
+              children: [
+                /*#__PURE__*/ _jsx("h2", {
+                  className: "text-2xl font-bold mb-4 print:text-black",
+                  children: "Education & Certifications",
+                }),
+                /*#__PURE__*/ _jsxs("div", {
+                  className:
+                    "space-y-1.5 text-sm text-muted-foreground print:text-gray-800",
+                  children: [
+                    /*#__PURE__*/ _jsx("p", {
+                      children:
+                        "B.S. Business Administration, Management & International Business | California Polytechnic State University, San Luis Obispo",
+                    }),
+                    /*#__PURE__*/ _jsx("p", {
+                      children: "Marketo Certified Expert | Adobe",
                     }),
                   ],
                 }),

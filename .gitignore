@@ -32,3 +32,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# career notes and employer documents: keep these out of the repo
+*.pdf
+*.pptx
+*.docx
+Nhat-Tran-Work-Record-*.md
+nhattran-experience-reference.md
+nhattran-me-*-update.md
+work-objectives.md
