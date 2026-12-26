@@ -4,10 +4,10 @@ A modern, responsive portfolio website showcasing professional experience, skill
 
 ## Features
 
-- **Dark/Light Theme Toggle** - Seamless theme switching with custom animations
+- **Editorial Design** - Magazine-style layout with a centred nameplate, red rubrics and hairline rules
+- **Dark/Light Theme Toggle** - Follows the system setting, with a System / Light / Dark switch
 - **Responsive Design** - Mobile-first approach that works on all devices
-- **Interactive UI** - Enhanced button animations and hover effects
-- **Professional Summary** - Dedicated page for recruiters
+- **Professional Summary** - Dedicated page for recruiters that prints on two pages
 - **Experience Timeline** - Chronological display of work history
 - **Project Showcase** - Highlighting key projects and achievements
 - **Skills Overview** - Comprehensive list of technical and professional skills
@@ -52,39 +52,34 @@ npm run dev
 ```
 my-experience/
 ├── app/                     # Next.js App Router
-│   ├── globals.css          # Global styles and custom animations
-│   ├── layout.jsx           # Root layout with theme provider
-│   ├── page.jsx             # Home page with experience content
+│   ├── globals.css          # Design tokens and component styles
+│   ├── layout.jsx           # Root layout, fonts and theme provider
+│   ├── page.jsx             # Home page (About, Experience, Projects)
+│   ├── opengraph-image.jsx  # Social share image
 │   └── summary/
 │       └── page.jsx         # Recruiter summary page
+├── assets/fonts/            # Font files for the share image
 ├── components/
 │   └── ui/                  # Reusable UI components (shadcn/ui)
 ├── hooks/                   # Custom React hooks
 │   ├── use-mobile.jsx       # Mobile viewport detection
 │   └── use-toast.jsx        # Toast notifications
-├── lib/                     # Utility functions
+├── lib/
+│   ├── content.js           # All site copy
+│   ├── typeset.js           # Typographic clean-up at render time
 │   └── utils.jsx            # Helper functions and utilities
 ├── public/                  # Static assets (images, icons)
 └── next.config.mjs          # Next.js configuration
 ```
 
-## Custom Features
+## Design
 
-### Button Animations
+The layout is modelled on print magazines: a centred nameplate, small red section labels, a single reading column, and hairline rules instead of cards.
 
-The project includes custom button animations:
-
-- **Theme/Summary Buttons**: 44x44px icon buttons with scale hover effect
-- **Social Buttons (GitHub/LinkedIn)**: Animated left border that flows from center
-- **Primary Button (Email)**: Pulse effect with subtle glow on hover
-- **Dark Mode Support**: All buttons adapt to the current theme
-
-### Color Palette
-
-- **Primary/Terracotta**: `#c45c48`
-- **Neutral Light**: `#fdfcfb` (background)
-- **Neutral Border**: `#e4dfd8`
-- **Dark Mode**: Custom neutral palette for dark backgrounds
+- **Typeface**: Jost for everything, loaded with `next/font`
+- **Colors**: ink `#121212` on white, with one red accent `#c8102e` (dark mode: `#f2f2f2` on `#121212`, accent `#f2586a`)
+- **Tokens**: colors, spacing and the type scale are CSS variables at the top of `app/globals.css`
+- **Content**: all copy lives in `lib/content.js`
 
 ## Scripts
 

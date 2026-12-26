@@ -1,10 +1,24 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
+import { profile } from "@/lib/content";
 
 export const alt = "Nhat Tran - Marketing Operations Expert";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
+const INK = "#121212";
+const SOFT = "#3d3d3d";
+const MUTE = "#666666";
+const RED = "#c8102e";
+
 export default async function Image() {
+  const fontDir = join(process.cwd(), "assets/fonts");
+  const [regular, medium] = await Promise.all([
+    readFile(join(fontDir, "Jost-400.ttf")),
+    readFile(join(fontDir, "Jost-500.ttf")),
+  ]);
+
   return new ImageResponse(
     (
       <div
@@ -13,101 +27,89 @@ export default async function Image() {
           height: "100%",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "center",
-          padding: "80px",
-          backgroundColor: "#f7f7f8",
-          fontFamily: "system-ui, sans-serif",
+          alignItems: "center",
+          backgroundColor: "#ffffff",
+          borderTop: `10px solid ${INK}`,
+          fontFamily: "Jost",
+          color: INK,
         }}
       >
         <div
           style={{
             display: "flex",
-            flexDirection: "column",
-            gap: "16px",
+            marginTop: "74px",
+            fontSize: "19px",
+            fontWeight: 500,
+            letterSpacing: "0.2em",
+            color: RED,
           }}
         >
-          <div
-            style={{
-              width: "48px",
-              height: "3px",
-              backgroundColor: "#627d98",
-              borderRadius: "2px",
-            }}
-          />
-          <h1
-            style={{
-              fontSize: "64px",
-              fontWeight: 800,
-              color: "#18181b",
-              letterSpacing: "-0.025em",
-              margin: 0,
-              lineHeight: 1.1,
-            }}
-          >
-            Nhat Tran
-          </h1>
-          <p
-            style={{
-              fontSize: "28px",
-              color: "#627d98",
-              margin: 0,
-              fontWeight: 500,
-            }}
-          >
-            Marketing Operations & Technology Professional
-          </p>
-          <p
-            style={{
-              fontSize: "18px",
-              color: "#71717a",
-              margin: "8px 0 0 0",
-              maxWidth: "700px",
-              lineHeight: 1.5,
-            }}
-          >
-            Building efficient marketing systems that drive measurable results
-            through automation, integration, and process optimization.
-          </p>
+          PORTFOLIO
         </div>
         <div
           style={{
             display: "flex",
-            gap: "12px",
-            marginTop: "40px",
+            marginTop: "20px",
+            fontSize: "136px",
+            lineHeight: 1,
+            letterSpacing: "-0.035em",
           }}
         >
-          {["Marketo", "Salesforce", "Data Governance", "AI Automation"].map(
-            (tag) => (
-              <span
-                key={tag}
-                style={{
-                  padding: "6px 14px",
-                  backgroundColor: "rgba(98, 125, 152, 0.1)",
-                  color: "#627d98",
-                  fontSize: "14px",
-                  fontWeight: 600,
-                  borderRadius: "4px",
-                }}
-              >
-                {tag}
-              </span>
-            )
-          )}
+          {profile.name}
         </div>
-        <p
+        <div
           style={{
+            display: "flex",
+            marginTop: "26px",
+            fontSize: "33px",
+            color: SOFT,
+          }}
+        >
+          {profile.role}
+        </div>
+        <div
+          style={{
+            display: "flex",
+            width: "1040px",
+            height: "5px",
+            marginTop: "50px",
+            borderTop: `1px solid ${INK}`,
+            borderBottom: `1px solid ${INK}`,
+          }}
+        />
+        <div
+          style={{
+            display: "flex",
+            width: "880px",
+            marginTop: "40px",
+            justifyContent: "center",
+            textAlign: "center",
+            fontSize: "27px",
+            lineHeight: 1.45,
+          }}
+        >
+          {profile.tagline}
+        </div>
+        <div
+          style={{
+            display: "flex",
             position: "absolute",
             bottom: "40px",
-            right: "80px",
-            fontSize: "16px",
-            color: "#a1a1aa",
-            margin: 0,
+            fontSize: "19px",
+            letterSpacing: "0.08em",
+            color: MUTE,
           }}
         >
           nhattran.me
-        </p>
+        </div>
       </div>
     ),
-    { ...size }
+    {
+      ...size,
+      fonts: [
+        { name: "Jost", data: regular, style: "normal", weight: 400 },
+        { name: "Jost", data: medium, style: "normal", weight: 500 },
+      ],
+    }
   );
 }

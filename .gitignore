@@ -41,3 +41,7 @@ Nhat-Tran-Work-Record-*.md
 nhattran-experience-reference.md
 nhattran-me-*-update.md
 work-objectives.md
+
+# local design mockups and browser test output
+.mockups/
+.playwright-mcp/

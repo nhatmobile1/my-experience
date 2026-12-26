@@ -13,84 +13,69 @@ Personal portfolio website for Nhat Tran showcasing marketing operations experti
 
 ```
 app/
-├── page.jsx           # Main portfolio (About, Experience, Projects tabs)
-├── summary/page.jsx   # Recruiter-friendly printable summary
-├── globals.css        # Custom styles, colors, animations
-└── layout.jsx         # Root layout with theme provider
+├── page.jsx             # Main portfolio (About, Experience, Projects tabs)
+├── summary/page.jsx     # Recruiter-friendly printable summary
+├── opengraph-image.jsx  # Social share image, rendered at build time
+├── globals.css          # Design tokens and all component styles
+└── layout.jsx           # Root layout, font loading, theme provider
 
+lib/
+├── content.js           # ALL site copy. Edit text here, not in the pages
+└── typeset.js           # Curly apostrophes and en dashes at render time
+
+assets/fonts/            # Jost TTFs used only by the share image (OFL)
 components/
-├── ui/                # 56 shadcn/ui components
-└── theme-provider.jsx # Dark/light theme support
+├── ui/                  # shadcn/ui components (not used by the two pages)
+└── theme-provider.jsx   # Dark/light theme support
 ```
 
-## Current Design System (Updated Jan 2026)
+## Current Design System (Updated Dec 2026)
 
-### Color Palette
-Moved from warm cream/terracotta (AI slop) to cool professional tones:
+Editorial layout modelled on The New Yorker and The Atlantic, set in a single sans serif.
 
-| Token | Light Mode | Dark Mode |
-|-------|------------|-----------|
-| Background | `#f7f7f8` | `#18181b` |
-| Foreground | `#18181b` | `#ffffff` |
-| Accent | `#627d98` (slate blue) | `#829ab1` |
-| Secondary | `#e8e8eb` | `#3f3f46` |
+### Direction
+- Centred nameplate under a 4px black top rule, double rule above the section tabs
+- About reads as a feature article: red rubric, headline, subheading, credential line, reading column, "By the numbers" side column
+- Experience is a single centred column of entries
+- Projects is a "front page": first project is a centred lead story, the rest run in two columns divided by hairlines
+- Hairline rules instead of cards. No boxes, no shadows, no pills
 
-CSS variables defined in `globals.css`:
-- `--accent-*` (50-900): Professional slate blue scale
-- `--neutral-*` (50-900): Cool zinc/gray scale
-- `--sage-*` (50-900): Slate secondary scale
+### Color Tokens
+Defined in `globals.css` in three tiers (constants → semantic → shadcn mappings). Themes switch only the semantic tier.
+
+| Token | Light | Dark |
+|-------|-------|------|
+| `--paper` | `#ffffff` | `#121212` |
+| `--ink` | `#121212` | `#f2f2f2` |
+| `--ink-soft` | `#3d3d3d` | `#cfcfcf` |
+| `--ink-mute` | `#666666` | `#9e9e9e` |
+| `--rule` | `#d9d9d9` | `#2e2e2e` |
+| `--signal` (red rubrics) | `#c8102e` | `#f2586a` |
+
+Red is used only for rubrics and the "Result" label. All text passes WCAG AA (lowest pair is 5.7:1).
 
 ### Typography
-- Sans: Geist (Next.js optimized)
-- Mono: Geist Mono
+- One family: Jost (variable, loaded with `next/font`), exposed as `--font-sans`
+- Headlines at regular weight, role and project titles at 500
+- Labels: 12px, weight 500, uppercase, 0.14em tracking (`.rubric` red, `.kicker` grey)
+- Fluid type scale in `--step-*` tokens. Body is 17 to 19px
+- Reading column is `--measure` (38rem), about 63 characters per line
+- No italics and no drop cap (both were dropped when the serif was replaced)
 
-### Border Radius
-- Base: `0.375rem` (6px)
-- Tags/badges: `rounded-sm` (2px)
-- Buttons: 6px
-- Cards: Uses base radius
+### Layout Classes
+`.frame` (page width), `.column` (40rem centred), `.feature-head`, `.feature-grid`, `.story`, `.numbers`, `.dept` / `.dept-head`, `.index-grid`, `.entry`, `.points`, `.toolline`, `.river`, `.story-card`, `.lead-story`, `.btn` (`-solid`, `-quiet`, `-icon`), `.sheet*` (summary page).
 
-### Animations
-Defined in `globals.css`:
-- `.animate-fade-in` - Subtle 0.4s fade with 8px translate
-- `.animate-fade-in-up` - 0.5s fade with 16px translate
-- `.stagger-1` through `.stagger-6` - Staggered delays (0.05s increments)
+### Behaviour
+- Border radius is 2px everywhere
+- Motion: one staggered rise on the masthead, a 220ms fade between tabs, all disabled under `prefers-reduced-motion`
+- Theme follows the system by default. The toggle cycles System, Light, Dark
+- Tabs are real ARIA tabs with arrow, Home and End keys, and keep the URL hash in sync
+- Touch targets are at least 44px
+- Print styles override the tokens so the summary prints black on white on two letter pages
 
-Applied to:
-- Header (fade-in)
-- Expertise cards (staggered fade-in-up)
-- Experience cards (staggered fade-in-up)
-- Project cards (staggered fade-in-up)
-
-### Button Variants
-Custom enhanced styles in `globals.css`:
-- `.btn-icon-enhanced` - Icon buttons (theme toggle, summary link)
-- `.btn-outline-enhanced` - Outline with animated left border accent
-- `.btn-primary-enhanced` - Primary with subtle lift on hover
-
-## Recent Updates (Jan 2026)
-
-### Design Overhaul
-Removed "AI slop" patterns per frontend design guidelines:
-
-**Before:**
-- Cream backgrounds (`#f8f6f3`)
-- Terracotta accents (`#c45c48`)
-- Warm neutral scale
-- 12px border radius
-- "Cozy webapp" aesthetic
-
-**After:**
-- Cool white backgrounds (`#f7f7f8`)
-- Slate blue accents (`#627d98`)
-- Cool neutral scale
-- 6px border radius
-- Clean, professional, content-focused
-
-### Files Modified
-1. `app/globals.css` - Complete color palette overhaul, new animations
-2. `app/page.jsx` - Added animation classes, updated border radius on tags
-3. `app/summary/page.jsx` - Updated border radius for consistency
+### History
+- Jan 2026: cream and terracotta replaced with cool slate blue and Geist
+- Dec 2026: full redesign to the editorial layout above. A Swiss grotesk version and a Garamond serif version were both tried and rejected in favour of the editorial layout in Jost
 
 ## Development
 
@@ -102,32 +87,11 @@ npm run lint   # ESLint
 
 ## Next Steps & Suggestions
 
-### Quick Wins
-- [ ] Add a custom favicon that matches the new color scheme
-- [ ] Consider a more distinctive display font for the name/headings
-- [ ] Add `prefers-reduced-motion` media query for accessibility
-
-### Content Improvements
-- [ ] Add metrics/numbers to more project cards where possible
-- [ ] Consider adding a "Certifications" section (Marketo Certified Expert)
-- [ ] Add testimonials or recommendations section
-
-### Technical Enhancements
-- [ ] Add page transitions between tabs (consider Framer Motion)
-- [ ] Implement view transitions API for tab switching
-- [ ] Add Open Graph images for better social sharing
-- [ ] Consider adding a blog or articles section
-
-### Design Refinements
-- [ ] Explore different typography pairings (e.g., distinctive display font)
-- [ ] Add subtle hover states to cards (border color shift)
-- [ ] Consider adding a subtle grid or dot pattern background
-- [ ] Evaluate dark mode contrast ratios
-
-### Performance
-- [ ] Audit and optimize images if any are added
-- [ ] Consider lazy loading for below-fold content
-- [ ] Review Core Web Vitals after deployment
+- [ ] Add a favicon that matches the new black, white and red scheme
+- [ ] Add metrics to more project cards where they can be confirmed
+- [ ] Remove unused dependencies (most Radix packages, recharts) and the unused `components/ui/` files
+- [ ] Upgrade Next.js to clear the `npm audit` advisories
+- [ ] Install ESLint so `npm run lint` works
 
 ## Design Guidelines Reference
 
@@ -143,11 +107,11 @@ When making design changes, reference:
 - The "cozy webapp" aesthetic
 
 ### Recommended Approaches
-- Cool color temperatures
+- Neutral or cool color temperatures
 - Sharp geometry (0-6px radius)
 - High contrast
 - Distinctive typography
-- Commit to a clear design direction (Swiss, Editorial, Dark Mode, etc.)
+- Stay inside the committed direction (editorial) rather than mixing styles
 
 ## Contact & Links
 
